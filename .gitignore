@@ -1,0 +1,92 @@
+# ==============================================================================
+# Sensitive Files & Credentials (Never Commit)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.env
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+secrets.toml
+**/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.keystore
+*credentials*.json
+*service_account*.json
+client_secret*.json
+token.json
+hf_token*
+.netrc
+.pypirc
+
+# ==============================================================================
+# Large ML Artifacts, Model Weights & Archives
+# ==============================================================================
+lab_outputs/
+**/lab_outputs/
+study_tip_gpt2/
+**/study_tip_gpt2/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.gguf
+*.zip
+*.tar.gz
+*.rar
+*.7z
+.huggingface/
+huggingface_cache/
+wandb/
+mlruns/
+
+# ==============================================================================
+# Python & Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================================================================
+# Jupyter, Logs, Editors & OS
+# ==============================================================================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.log
+study_tip_session_history.csv
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Track lightweight capstone evidence while keeping model checkpoints ignored.
+!Capstone_Assignment_2501940072/lab_outputs/
+!Capstone_Assignment_2501940072/lab_outputs/dataset_split.json
+!Capstone_Assignment_2501940072/lab_outputs/evaluation_comparison.png
+!Capstone_Assignment_2501940072/lab_outputs/evaluation_raw.csv
+!Capstone_Assignment_2501940072/lab_outputs/evaluation_summary.json
+!Capstone_Assignment_2501940072/lab_outputs/heldout_outputs.csv
+!Capstone_Assignment_2501940072/lab_outputs/training_log.csv
+!Capstone_Assignment_2501940072/lab_outputs/training_loss.png
